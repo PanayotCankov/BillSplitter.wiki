@@ -17,3 +17,4 @@ etc. etc.
 
 OCR Engines:
  - https://github.com/tesseract-ocr/tesseract
+ - https://github.com/antimatter15/ocrad.js
