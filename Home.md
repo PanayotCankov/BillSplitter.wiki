@@ -6,6 +6,7 @@ We want to create an app that:
  - It would be nice if the item selection can be shared with everyone
  - If there are multiple items of the same type, would let you select a quantitty
  - If there is a single item that has to be split between multiple people, would let you select a fraction
+ - Calculate tip
 
 Eventually use cloud to:
  - Allow a single user to log bills from multiple accounts
