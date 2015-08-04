@@ -13,3 +13,7 @@ Eventually use cloud to:
  - Visualize monthly expenses
 
 etc. etc.
+
+
+OCR Engines:
+ - https://github.com/tesseract-ocr/tesseract
